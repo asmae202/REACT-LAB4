@@ -1,0 +1,6 @@
+.todo-list {
+  list-style: none;      /* Supprime les puces */
+  padding: 0;
+  margin: 0 auto;
+  max-width: 400px;      /* Centre la liste et limite la largeur */
+}
